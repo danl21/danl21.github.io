@@ -10,7 +10,7 @@ redirect_from:
 About
 =======
 
-I’m a lecturer in computational mathematics at the [School of Mathematics and Statistics](https://www.st-andrews.ac.uk/mathematics-statistics/) at the [University of St Andrews](www.st-andrews.ac.uk)
+I’m a senior lecturer in computational mathematics at the [School of Mathematics and Statistics](https://www.st-andrews.ac.uk/mathematics-statistics/) at the [University of St Andrews](www.st-andrews.ac.uk)
 
 My research interests are in fluid dynamics, in particular in turbulent flows, please click through to the publication pages for more information, movies, data and code for each piece of work.
 
